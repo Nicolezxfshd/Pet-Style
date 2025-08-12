@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>PetStyle Loja Virtual</title>
+  <link rel="stylesheet" href="src/output.css">
+</head>
+<body style="background-color: var(--color-red-300);" class="flex flex-col gap-8">
+  <h1 class="text-3xl font-bold text-center mt-4 italic">PetStyle Loja Virtual</h1>
+  <img 
+    src="https://images.pexels.com/photos/1314550/pexels-photo-1314550.jpeg?_gl=1*1bxlddk*_ga*MjAzODUwOTE2OS4xNzU0NjA2Mzk0*_ga_8JE65Q40S6*czE3NTQ2MDYzOTMkbzEkZzEkdDE3NTQ2MDcwMzMkajU0JGwwJGgw" 
+    alt="Banner PetStyle" 
+    class="w-full h-64 object-cover mt-4 mb-6 rounded-lg shadow-lg"
+  >
+
+  <!-- Menu centralizado -->
+  <nav class="flex items-center justify-center gap-x-8 py-4">
+    <a href="#comprar" class="btn-azul">Comprar</a>
+    <a href="#gato" class="btn-azul">Gato</a>
+    <a href="#cachorro" class="btn-azul">Cachorro</a>
+    <a href="#saiba-mais" class="btn-laranja">Saiba Mais</a>
+  </nav>
+
+  <!-- Grid de Produtos -->
+  <section class="max-w-5xl mx-auto px-4 py-8">
+    <h2 class="text-2xl font-bold mb-6 text-center">Produtos em Destaque</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Caminhas -->
+      <div class="card">
+        <div class="w-full h-40 bg-gray-200 flex items-center justify-center rounded mb-4 overflow-hidden">
+          <img src="https://images.pexels.com/photos/248280/pexels-photo-248280.jpeg?_gl=1*qrkawq*_ga*MjAzODUwOTE2OS4xNzU0NjA2Mzk0*_ga_8JE65Q40S6*czE3NTQ2MDYzOTMkbzEkZzEkdDE3NTQ2MDg0NTMkajMxJGwwJGgw" alt="Caminha" class="object-cover w-full h-full" />
+        </div>
+        <h3 class="text-lg font-semibold mb-2">Caminha</h3>
+        <p class="text-xl font-bold text-blue-700 mb-4">R$ 129,90</p>
+        <button class="btn-azul">Adicionar ao Carrinho</button>
+      </div>
+      <!-- Brinquedos -->
+      <div class="card">
+        <div class="w-full h-40 bg-gray-200 flex items-center justify-center rounded mb-4 overflow-hidden">
+          <img src="https://images.pexels.com/photos/1562983/pexels-photo-1562983.jpeg?_gl=1*1bd0pvu*_ga*MjAzODUwOTE2OS4xNzU0NjA2Mzk0*_ga_8JE65Q40S6*czE3NTQ2MDYzOTMkbzEkZzEkdDE3NTQ2MDgzMDAkajQwJGwwJGgw" alt="Brinquedo" class="object-cover w-full h-full" />
+        </div>
+        <h3 class="text-lg font-semibold mb-2">Brinquedo</h3>
+        <p class="text-xl font-bold text-blue-700 mb-4">R$ 39,50</p>
+        <button class="btn-azul">Adicionar ao Carrinho</button>
+      </div>
+      <!-- Acessórios -->
+      <div class="card">
+        <div class="w-full h-40 bg-gray-200 flex items-center justify-center rounded mb-4 overflow-hidden">
+          <img src="https://images.pexels.com/photos/3468655/pexels-photo-3468655.jpeg?_gl=1*a04emq*_ga*MjAzODUwOTE2OS4xNzU0NjA2Mzk0*_ga_8JE65Q40S6*czE3NTQ2MDYzOTMkbzEkZzEkdDE3NTQ2MDg1MzUkajI0JGwwJGgw" alt="Acessório" class="object-cover w-full h-full" />
+        </div>
+        <h3 class="text-lg font-semibold mb-2">Acessório</h3>
+        <p class="text-xl font-bold text-blue-700 mb-4">R$ 59,90</p>
+        <button class="btn-azul">Adicionar ao Carrinho</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos de Clientes -->
+  <section class="max-w-5xl mx-auto px-4 py-8">
+    <h2 class="text-2xl font-bold mb-6 text-center">O que nossos clientes dizem</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 justify-center">
+      <div class="card-depoimento">
+        <p class="text-gray-700 italic mb-2">"Amei a qualidade dos produtos! Meu pet adorou a caminha nova."</p>
+        <span class="font-bold text-blue-600">— Ana Paula</span>
+      </div>
+      <div class="card-depoimento">
+        <p class="text-gray-700 italic mb-2">"Entrega super rápida e atendimento excelente. Recomendo muito!"</p>
+        <span class="font-bold text-blue-600">— Carlos Silva</span>
+      </div>
+      <div class="card-depoimento">
+        <p class="text-gray-700 italic mb-2">"Os brinquedos são resistentes e meu cachorro se diverte demais."</p>
+        <span class="font-bold text-blue-600">— Juliana Souza</span>
+      </div>
+      <div class="card-depoimento">
+        <p class="text-gray-700 italic mb-2">"Variedade incrível de acessórios, sempre encontro o que preciso!"</p>
+        <span class="font-bold text-blue-600">— Roberto Lima</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulário de Contato -->
+  <section class="max-w-2xl mx-auto px-4 py-8">
+    <h2 class="text-2xl font-bold mb-6 text-center">Contate-nos</h2>
+    <form class="flex flex-col gap-4 bg-white rounded-lg shadow-lg p-6">
+      <label class="font-semibold" for="email">Email</label>
+      <input id="email" name="email" type="email" required class="input-arredondado" placeholder="Seu email">
+
+      <label class="font-semibold" for="telefone">Telefone</label>
+      <input id="telefone" name="telefone" type="tel" required class="input-arredondado" placeholder="(99) 99999-9999">
+
+      <label class="font-semibold" for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" required rows="4" class="textarea-arredondada" placeholder="Digite sua mensagem..."></textarea>
+
+      <button type="submit" class="mt-4 btn-azul">Enviar</button>
+    </form>
+  </section>
+</body>
+</html>
